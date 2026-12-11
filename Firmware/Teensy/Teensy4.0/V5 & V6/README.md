@@ -1,4 +1,4 @@
-# [English text below](#dnms-firmware-teensy4.0-v5-&-v6-english)
+# [English text below](#dnms-firmware-teensy40-v5--v6-english)
 
 # DNMS Firmware Teensy4.0 V5 & V6
 
@@ -15,7 +15,7 @@ Bitte beachten: Wird das IM72D128 Mikrofon eingesetzt, muss auf dem Teensy4.0 Bo
  	+  Die Parameterwerte zur Frequenzgangkorrektur sind nicht mehr in der Firmware fest abgespeichert. Es werden für jeden Mikrofontyp 31 Korrekturwerte vom Kommunikationsprozessor an die Teensy Firmware beim Start übertragen, daraus berechnet die Teensy Firmware die Korrekturwerte für den gewählten Mikrofontyp für die FFT Bins.
  	+  Änderung der Filterparameter für die I²C Kommunikation zwischen Teensy und Kommunikationsprozessor, dadurch stabilere I²C Übertragung. Beim Kompilieren der Firmware ist es deshalb notwendig die angepasste teensy4_i2c-master Library zu benutzen (zu finden unter Firmware/Teensy/Teensy4.0/).
  
-  	<mark>Achtung: Um diese Firmware zu nutzen, ist die Firmware Version airrohr-DNMS-6.0.0 (oder höher) beim NodeMCU Kommunikationsprozessor oder beim Raspberry Pi  die Version dnms-0.9.27 bzw. dnms-0.9.28 (oder höher) notwendig. Nur diese Versionen haben die Parameter zur Frequenzgangkorrektur abgespeichert und übertragen diese Werte beim Start.<mark>
+  	<mark>Achtung: Um diese Firmware zu nutzen, ist die Firmware Version airrohr-DNMS-6.0.0 (oder höher) beim NodeMCU Kommunikationsprozessor oder beim Raspberry Pi  die Version dnms-0.9.27 bzw. dnms-0.9.28 (oder höher) notwendig. Nur diese Versionen haben die Parameter zur Frequenzgangkorrektur abgespeichert und übertragen diese Werte beim Start.</mark>
  
 
 - DNMS_V5.9.x  für IM72D128 und ICS-43434 Mikrofone mit dem Unterschied zur Version DNMS_V5.8.x, dass zusätzlich C-Werte berechnet und abgerufen werden können. Wenn keine C-Werte benötigt werden, ist die Version  DNMS_V5.8.x weiterhin aktuell. Eine Version mit Abfrage der C-Werte ist die Raspberry Pi Version dnms-0.9.25. Eine Abfrage der C-Werte für die NodeMCU Firmware ist z.Zt. nicht geplant.
@@ -68,7 +68,7 @@ Please note: If the IM72D128 microphone is used, the firmware DNMS_V5.2.6 or DNM
  	+  The parameter values for frequency response correction are no longer hard-coded in the firmware. For each microphone type, 31 correction values are transferred from the communication processor to the Teensy firmware at start-up; the Teensy firmware then uses these to calculate the correction values for the selected microphone type for the FFT bins.
  	+  Changes to the filter parameters for I²C communication between the Teensy and the communication processor, resulting in more stable I²C transmission. When compiling the firmware, it is therefore necessary to use the modified teensy4_i2c-master library (located in Firmware/Teensy/Teensy4.0/).
  
- 	<mark>Please note: To use this firmware, the NodeMCU communication processor must be running firmware version airrohr-DNMS-6.0.0 (or later), whilst the Raspberry Pi must be running version dnms-0.9.27 or dnms-0.9.28 (or later). Only these versions have the frequency response correction parameters stored and transmit these values on start-up.<mark>
+ 	<mark>Please note: To use this firmware, the NodeMCU communication processor must be running firmware version airrohr-DNMS-6.0.0 (or later), whilst the Raspberry Pi must be running version dnms-0.9.27 or dnms-0.9.28 (or later). Only these versions have the frequency response correction parameters stored and transmit these values on start-up.</mark>
 
 - DNMS_V5.9.x  for IM72D128 and ICS-43434 microphones; the difference from version DNMS_V5.8.x is that C-values can now also be calculated and retrieved. If C-values are not required, version  DNMS_V5.8.x remains the current version. One version that retrieves C-values is the Raspberry Pi version dnms-0.9.25. There are currently no plans to retrieve C-values for the NodeMCU firmware.
 
