@@ -1,6 +1,6 @@
 # [English text below](#dnms-firmware-teensy40-v5-english)
 
-# DNMS Firmware Teensy4.0 V5
+# DNMS Firmware Teensy4.0 V5 & V6
 
 ## V5 realisiert neben der Funktionalität von V4 zusätzlich die Berechnung und Ausgabe von Z-Werten
 
@@ -54,7 +54,7 @@ IM72D128: im Wechsel 500ms an und 500ms aus
 ------------------------------------------------------------------------
 
 
-# DNMS Firmware Teensy4.0 V5 English
+# DNMS Firmware Teensy4.0 V5 & V6 English
 
 ## V5 realizes besides the functionality of V4 the calculation and output of Z-values 
 
